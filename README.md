@@ -6,7 +6,7 @@ Discover curated trips across Bangladesh and beyond, with an AI travel concierge
 **🔗 Backend API:** https://tripplanner-server-tclz.onrender.com
 **📦 Backend Repository:** https://github.com/rashedmojammel/TripPlanner-Server
 
-> ⏳ **Note for reviewers:** The backend runs on Render's free tier and sleeps after inactivity. The **first request may take 30–60 seconds** to wake the server — please open the site and wait a moment before testing.
+> ⏳ **Note for reviewers:** The backend runs on Render's free tier and sleeps after inactivity. The **first request may take 30–60 seconds** to wake the server — please open the site and wait a moment before testing!
 
 ---
 

@@ -17,7 +17,7 @@ Discover curated trips across Bangladesh and beyond, with an AI travel concierge
 | Email | `demo@tripplanner.com` |
 | Password | `Demo1234!` |
 
-Or simply click the **"✨ Try Demo Account"** button on the login page — it auto-fills and signs in. Google login is also supported.
+Or simply click the **"✨ Try Demo Account"** button on the login page — it auto-fills and signs in. Google login is also supported!
 
 ---
 
